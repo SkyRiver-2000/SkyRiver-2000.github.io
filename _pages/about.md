@@ -182,6 +182,6 @@ In my spare time, I love:
 - **Music:** I listen to pop. songs, musicals, symphonies, etc. I also play the piano and sing.
 - **Sports:** I watch NBA, F1, etc. games. I am a fan of James Harden and Lewis Hamilton.
 
-<!-- <div style="padding-top: 100px; transform: scale(0.5); transform-origin: top center;">
-    <script style="width:50%" type="text/javascript" id="clustrmaps" src="//cdn.clustrmaps.com/map_v2.js?cl=ffffff&w=a&t=tt&d=pfXNheCGCTq2ev5ATlMo7sNGDhev4oUjVOF5WLbyZao"></script>
-</div> -->
+<div style="padding-top: 100px; transform: scale(0.5); transform-origin: top center;">
+  <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=dStJXSA7aa8BR81QoWdSA_Ql7fu--2Ig9QGC2Y4E_k8&cl=ffffff&w=a"></script>
+</div>
