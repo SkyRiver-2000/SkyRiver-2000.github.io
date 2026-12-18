@@ -29,6 +29,7 @@ Feel free to reach out to me if you are interested in academic discussion / coll
 <!-- **I am looking for 2026 summer research internship globally!** Feel free to reach out to me if there is an opportunity that you believe I am a good fit, or you are interested in academic discussion / collaboration. -->
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 Three papers [**ECL**](https://arxiv.org/pdf/2601.21742), [**MemQ**]((https://arxiv.org/abs/2605.08374), and [**X-Tree**](https://arxiv.org/pdf/2609.32993) are accepted by **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 One paper [**MemRL**](https://arxiv.org/pdf/2601.03192) is accepted by **NeurIPS 2026**.
 - *2026.06*: &nbsp;🎉🎉 I will attent ICML 2026 at Seoul during Jul 5-10, 2026. Let's connect!
 - *2026.04*: &nbsp;🎉🎉 I am awarded as a Golden Reviewer for ICML 2026.
@@ -54,7 +55,7 @@ Junyao Yang, Zongxia Li, Yucheng Shi, Zhongzhi Li, Ruhan Wang, **Ruiwen Zhou**, 
 
 Sitao Cheng, Xunjian Yin, Zhiyuan Sun, Yuxuan Li, **Ruiwen Zhou**, Xiangru Jian, Victor Zhong
 
-***arXiv preprint*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2609.32993) | [Code](https://github.com/sitaocheng/X-Tree/) \]
+***ICLR 2027*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2609.32993) | [Code](https://github.com/sitaocheng/X-Tree/) \]
 </div>
 
 <br>
@@ -65,7 +66,7 @@ Sitao Cheng, Xunjian Yin, Zhiyuan Sun, Yuxuan Li, **Ruiwen Zhou**, Xiangru Jian,
 
 Junwei Liao, Haoting Shi, **Ruiwen Zhou**, Jiaqian Wang, Shengtao Zhang, Wei Zhang, Weinan Zhang, Ying Wen, Zhiyu Li, Feiyu Xiong, Bo Tang, Muning Wen
 
-***arXiv preprint*** &nbsp; \[ [Paper](https://arxiv.org/abs/2605.08374) | [Code](https://github.com/jwliao-ai/MemQ) \]
+***ICLR 2027*** &nbsp; \[ [Paper](https://arxiv.org/abs/2605.08374) | [Code](https://github.com/jwliao-ai/MemQ) \]
 </div>
 
 <br>
@@ -76,7 +77,7 @@ Junwei Liao, Haoting Shi, **Ruiwen Zhou**, Jiaqian Wang, Shengtao Zhang, Wei Zha
 
 **Ruiwen Zhou**<superscript>*</superscript>, Maojia Song<superscript>*</superscript>, Xiaobao Wu, Sitao Cheng, Xunjian Yin, Yuxi Xie, Zoey Hao, Wenyue Hua, Liangming Pan, Soujanya Poria, Min-Yen Kan
 
-***arXiv preprint*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2601.21742) | [Code](https://github.com/skyriver-2000/epistemic-context-learning) \]
+***ICLR 2027*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2601.21742) | [Code](https://github.com/skyriver-2000/epistemic-context-learning) \]
 </div>
 
 <br>
@@ -174,7 +175,7 @@ Xiaobao Wu, Liangming Pan, Yuxi Xie, **Ruiwen Zhou**, Shuai Zhao, Yubo Ma, Mingz
 # ✉️ Academic Services
 
 - **Reviewer:** ICML (2026), NeurIPS (2026), ICLR (2027), ARR (2026), TPAMI.
-- **Volunteer:** SIGIR (2024, Co-Hosting the GenIR Workshop)
+<!-- - **Volunteer:** SIGIR (2024, Co-Hosting the GenIR Workshop) -->
 
 # 👀 Miscellaneous
 In my spare time, I love:
