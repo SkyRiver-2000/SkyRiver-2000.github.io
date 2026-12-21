@@ -29,7 +29,7 @@ Feel free to reach out to me if you are interested in academic discussion / coll
 <!-- **I am looking for 2026 summer research internship globally!** Feel free to reach out to me if there is an opportunity that you believe I am a good fit, or you are interested in academic discussion / collaboration. -->
 
 # 🔥 News
-- *2026.12*: &nbsp;🎉🎉 Three papers [**ECL**](https://arxiv.org/pdf/2601.21742), [**MemQ**]((https://arxiv.org/abs/2605.08374), and [**X-Tree**](https://arxiv.org/pdf/2609.32993) are accepted by **ICLR 2027**.
+- *2026.12*: &nbsp;🎉🎉 Three papers [**ECL**](https://arxiv.org/pdf/2601.21742), [**MemQ**](https://arxiv.org/abs/2605.08374), and [**X-Tree**](https://arxiv.org/pdf/2609.32993) are accepted by **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 One paper [**MemRL**](https://arxiv.org/pdf/2601.03192) is accepted by **NeurIPS 2026**.
 - *2026.06*: &nbsp;🎉🎉 I will attent ICML 2026 at Seoul during Jul 5-10, 2026. Let's connect!
 - *2026.04*: &nbsp;🎉🎉 I am awarded as a Golden Reviewer for ICML 2026.
