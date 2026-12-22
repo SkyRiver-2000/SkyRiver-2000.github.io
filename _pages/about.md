@@ -22,7 +22,7 @@ I am a Ph.D. candidate in CS at National University of Singapore (NUS), supervis
 My recent research focuses on how LLMs acquire, understand, and utilize context to build accurate beliefs about environment. Specifically:
 - Diagnostics and post-training for long-horizon agents.
 - Episodic memory and dynamic context management.
-- Belief modeling in multi-agent systems.
+- Communication in multi-agent systems.
 
 Feel free to reach out to me if you are interested in academic discussion / collaboration.
 
