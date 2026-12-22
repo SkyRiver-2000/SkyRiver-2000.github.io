@@ -19,7 +19,7 @@ redirect_from:
 
 I am a Ph.D. candidate in CS at National University of Singapore (NUS), supervised by [Prof. Min-Yen Kan](https://www.comp.nus.edu.sg/~kanmy/) and [Prof. Soujanya Poria](https://soujanyaporia.github.io/). Previously, I obtained my Master's degree in Computer Science and Bachelor's degree in Information Engineering from Shanghai Jiao Tong University (SJTU), fortunately advised by [Prof. Weinan Zhang](https://wnzhang.net). I also work closely with [Dr. Wenyue Hua](https://wenyueh.github.io/en/), [Prof. Liangming Pan](http://liangmingpan.bio/), and [Prof. Muning Wen](https://morning9393.github.io/).
 
-My recent research focuses on how LLMs understand, and utilize context, toward modeling general agent beliefs. Specifically:
+My recent research focuses on how LLMs acquire, understand, and utilize context to build accurate beliefs about environment. Specifically:
 - Diagnostics and post-training for long-horizon agents.
 - Episodic memory and dynamic context management.
 - Belief modeling in multi-agent systems.
