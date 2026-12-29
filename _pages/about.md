@@ -22,7 +22,7 @@ I am a Ph.D. candidate in CS at National University of Singapore (NUS), supervis
 My recent research focuses on how LLMs acquire, understand, and utilize their context. Specifically:
 - Diagnostics and post-training for long-horizon agents.
 - Episodic memory and dynamic context management.
-- Communication in multi-agent systems.
+- Interaction in multi-agent systems.
 
 Feel free to reach out if you are interested in academic discussion / collaboration.
 
@@ -31,7 +31,7 @@ Feel free to reach out if you are interested in academic discussion / collaborat
 # 🔥 News
 - *2026.12*: &nbsp;🎉🎉 Three papers [**ECL**](https://arxiv.org/pdf/2601.21742), [**MemQ**](https://arxiv.org/pdf/2605.08374), and [**X-Tree**](https://arxiv.org/pdf/2609.32993) are accepted by **ICLR 2027**.
 - *2026.09*: &nbsp;🎉🎉 One paper [**MemRL**](https://arxiv.org/pdf/2601.03192) is accepted by **NeurIPS 2026**.
-- *2026.06*: &nbsp;🎉🎉 I will attent ICML 2026 at Seoul during Jul 5-10, 2026. Let's connect!
+- *2026.06*: &nbsp;🎉🎉 I will attend ICML 2026 at Seoul during Jul 5-10, 2026. Let's connect!
 - *2026.04*: &nbsp;🎉🎉 I am awarded as a Golden Reviewer for ICML 2026.
 
 # 📝 Selected Publications
@@ -71,11 +71,22 @@ Feel free to reach out if you are interested in academic discussion / collaborat
 
 <div class='paper-box-text' markdown="1" style="padding-top: 10px;">
 
+**<font color="navy">MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training</font>**
+
+Shengtao Zhang, Jiaqian Wang, **Ruiwen Zhou**, Haokai Zhang, Zimeng Chen, Junwei Liao, Wenjun Xiong, Haoting Shi, Albert Meng, Bingning Wang, Weinan Zhang, Jun Wang, Ying Wen, Muning Wen
+
+***arXiv preprint*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2612.44208) | [Code]() \]
+</div>
+
+<br>
+
+<div class='paper-box-text' markdown="1" style="padding-top: 10px;">
+
 **<font color="navy">MemQ: Integrating Q-Learning into Self-Evolving Memory Agents over Provenance DAGs</font>**
 
 Junwei Liao, Haoting Shi, **Ruiwen Zhou**, Jiaqian Wang, Shengtao Zhang, Wei Zhang, Weinan Zhang, Ying Wen, Zhiyu Li, Feiyu Xiong, Bo Tang, Muning Wen
 
-***ICLR 2027*** &nbsp; \[ [Paper](https://arxiv.org/abs/2605.08374) | [Code](https://github.com/jwliao-ai/MemQ) \]
+***ICLR 2027*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2605.08374) | [Code](https://github.com/jwliao-ai/MemQ) \]
 </div>
 
 <br>
