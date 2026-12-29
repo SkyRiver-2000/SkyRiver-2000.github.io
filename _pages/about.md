@@ -75,7 +75,7 @@ Feel free to reach out if you are interested in academic discussion / collaborat
 
 Shengtao Zhang, Jiaqian Wang, **Ruiwen Zhou**, Haokai Zhang, Zimeng Chen, Junwei Liao, Wenjun Xiong, Haoting Shi, Albert Meng, Bingning Wang, Weinan Zhang, Jun Wang, Ying Wen, Muning Wen
 
-***arXiv preprint*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2612.44208) | [Code]() \]
+***arXiv preprint*** &nbsp; \[ [Paper](https://arxiv.org/pdf/2612.44208) | [Code](https://github.com/ssttzhang/MemDist) \]
 </div>
 
 <br>
